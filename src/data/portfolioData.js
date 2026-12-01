@@ -166,7 +166,7 @@ export const portfolioData = {
       tech: ['Node.js', 'JavaScript', 'Regression Analysis', 'npm Package', 'Algorithms'],
       github: 'https://github.com/royayon',
       external: 'https://www.npmjs.com/package/curfi',
-      image: '/images/demo.png',
+      image: '/images/curfi-banner.jpg',
     },
     {
       title: 'Cognitive Fatigue Detection via Gait & Biosensors',
@@ -176,7 +176,7 @@ export const portfolioData = {
       tech: ['PyTorch', 'ResGCN', 'Multimodal Vision', 'EEG / EDA Biosignals', 'Python'],
       github: 'https://github.com/royayon',
       external: 'https://doi.org/10.3390/technologies12030038',
-      image: '/images/digits.png',
+      image: '/images/fatigue-banner.jpg',
     },
     {
       title: 'AI Study Planner',

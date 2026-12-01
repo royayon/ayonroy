@@ -156,7 +156,7 @@ export const portfolioData = {
       tech: ['TypeScript', 'VS Code API', 'Jupyter', 'Node.js', 'Extension'],
       github: 'https://github.com/royayon/NoteBookAwesome',
       external: 'https://github.com/royayon/NoteBookAwesome',
-      image: '/images/notebookawesome.png',
+      image: '/images/notebookawesome-banner.jpg',
     },
     {
       title: 'CurFi: Automated Curve-Fitting Library',

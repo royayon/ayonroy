@@ -13,44 +13,42 @@ export default function FeaturedProjects() {
         <span className="number">03.</span> Some Things I&apos;ve Built
       </h2>
 
-      <div className="space-y-28">
+      <div className="space-y-20 md:space-y-28">
         {featuredProjects.map((project, idx) => {
           const isEven = idx % 2 === 0;
 
           return (
             <div
               key={project.title}
-              className="relative grid grid-cols-1 md:grid-cols-12 items-center gap-4"
+              className="grid grid-cols-1 lg:grid-cols-12 items-center gap-6 lg:gap-8"
             >
               {/* Project Image */}
               <div
-                className={`relative z-10 md:row-start-1 h-64 sm:h-80 md:h-[340px] rounded overflow-hidden shadow-2xl group ${
-                  isEven
-                    ? 'md:col-start-1 md:col-end-8'
-                    : 'md:col-start-5 md:col-end-13'
+                className={`relative aspect-video w-full rounded-lg overflow-hidden shadow-2xl border border-lightNavy/80 bg-darkNavy group ${
+                  isEven ? 'lg:col-span-7 lg:order-1' : 'lg:col-span-7 lg:order-2'
                 }`}
               >
                 <a
                   href={project.external || project.github}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
-                  className="block w-full h-full bg-green"
+                  className="block w-full h-full"
                 >
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-full object-cover object-center filter grayscale contrast-100 mix-blend-multiply transition-all duration-300 group-hover:filter-none group-hover:mix-blend-normal"
+                    className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
-                  <div className="absolute inset-0 bg-navy/40 mix-blend-screen transition-opacity duration-300 group-hover:opacity-0" />
+                  <div className="absolute inset-0 bg-navy/15 transition-opacity duration-300 group-hover:opacity-0 pointer-events-none" />
                 </a>
               </div>
 
-              {/* Project Content Overlay */}
+              {/* Project Content */}
               <div
-                className={`relative z-20 md:row-start-1 p-6 md:p-0 rounded md:bg-transparent bg-lightNavy/90 backdrop-blur-sm md:backdrop-blur-none ${
+                className={`p-6 sm:p-7 lg:p-0 rounded-lg bg-lightNavy/85 lg:bg-transparent border border-lightNavy/60 lg:border-0 ${
                   isEven
-                    ? 'md:col-start-6 md:col-end-13 md:text-right'
-                    : 'md:col-start-1 md:col-end-8 md:text-left'
+                    ? 'lg:col-span-5 lg:order-2 lg:text-right'
+                    : 'lg:col-span-5 lg:order-1 lg:text-left'
                 }`}
               >
                 <p className="font-mono text-green text-xs tracking-wider mb-2">
@@ -67,13 +65,13 @@ export default function FeaturedProjects() {
                   </a>
                 </h3>
 
-                <div className="md:bg-lightNavy md:p-6 rounded md:shadow-xl text-lightSlate text-sm sm:text-base leading-relaxed mb-4">
+                <div className="lg:bg-lightNavy lg:p-6 lg:rounded-lg lg:shadow-xl lg:border lg:border-lightNavy/80 text-lightSlate text-sm sm:text-base leading-relaxed mb-5">
                   <p>{project.description}</p>
                 </div>
 
                 <ul
-                  className={`flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-slate mb-6 ${
-                    isEven ? 'md:justify-end' : 'md:justify-start'
+                  className={`flex flex-wrap gap-x-4 gap-y-1.5 font-mono text-xs text-slate mb-6 ${
+                    isEven ? 'lg:justify-end' : 'lg:justify-start'
                   }`}
                 >
                   {project.tech.map((t) => (
@@ -83,7 +81,7 @@ export default function FeaturedProjects() {
 
                 <div
                   className={`flex items-center space-x-4 text-lightestSlate ${
-                    isEven ? 'md:justify-end' : 'md:justify-start'
+                    isEven ? 'lg:justify-end' : 'lg:justify-start'
                   }`}
                 >
                   {project.github && (

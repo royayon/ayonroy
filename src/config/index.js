@@ -1,15 +1,15 @@
 module.exports = {
-  siteTitle: 'Ayon Roy | CSE',
+  siteTitle: 'Ayon Roy | Ph.D. Candidate & AI Researcher',
   siteDescription:
-    'Ayon Roy is a Computer Science and Engineering(CSE) student based in Dhaka, Bangladesh who specializes in developing exceptional, high-quality websites and applications and also specializes in Machine Learning and DeepLearning.',
+    'Ayon Roy is a Ph.D. candidate in Computer Science at UT Arlington specializing in machine learning, multimodal data analysis, and agentic AI systems.',
   siteKeywords:
-    'Ayon Roy, Ayon, Ayon, royayon, software engineer, front-end engineer, web developer, javascript, dhaka, bangladesh, ML, DL, backend developper',
-  siteUrl: 'https://ayonroy.com/',
+    'Ayon Roy, royayon, Ph.D. candidate, UT Arlington, UTA, machine learning, deep learning, AI researcher, multi-modal, agentic AI, computer science, software engineer',
+  siteUrl: 'https://www.ayonroy.com/',
   siteLanguage: 'en_US',
   googleAnalyticsID: '',
   googleVerification: '',
   name: 'Ayon Roy',
-  location: 'Dhaka, Bangladesh',
+  location: 'Arlington, TX, USA',
   email: 'royshouhag@gmail.com',
   github: 'https://github.com/royayon',
   twitterHandle: '@helloAyon',

@@ -31,7 +31,7 @@
   "overrides": {
     "postcss": "$postcss",
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.6"
+      "minimatch": "^11.0.10"
     }
   }
 }
